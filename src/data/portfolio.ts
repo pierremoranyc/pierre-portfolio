@@ -58,7 +58,7 @@ export const profile = {
   github: "https://github.com/pierremoranyc",
   linkedin: "https://www.linkedin.com/in/pierremoraerazo",
   resume: "/Pierre_Mora_Resume.pdf",
-  portrait: "/pierre-mora-portrait.png",
+  portrait: "/pierre-mora-portrait.webp",
 };
 
 export const projects: Project[] = [

@@ -134,6 +134,11 @@ function Hero() {
               <img
                 src={profile.portrait}
                 alt="Portrait of Pierre Mora"
+                width="532"
+                height="552"
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
                 className="portrait-image h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_28%,transparent_0,rgba(4,8,15,0.02)_48%,rgba(4,8,15,0.42)_100%)]" />
